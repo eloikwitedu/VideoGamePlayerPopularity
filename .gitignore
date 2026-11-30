@@ -1,0 +1,41 @@
+
+# macOS system files
+.DS_Store
+.AppleDouble
+._*
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# VS Code settings
+.vscode/
+
+# Python build and distribution files
+build/
+dist/
+*.egg-info/
+
+# Python testing and analysis cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files
+*.tmp
+~$*

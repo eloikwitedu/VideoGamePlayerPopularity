@@ -1,0 +1,7 @@
+# Analyzing Video Game Popularity on Steam
+
+## Abstract
+This study assesses the relationship between video game characteristics and popularity on Steam, measured through peak concurrent player counts (CCU). Using the March 2025 Steam Games Database, exploratory data analysis, Spearman correlation analysis, and Random Forest regression were conducted on 18,939 observations retained after data cleaning. Results indicated that video game popularity is heavily right skewed, with game age showing little correlation with peak CCU and multiplayer games generally achieving higher player counts. Popularity also varied considerably across genres. The Random Forest model performed better than the baseline model, reducing mean absolute error by 51.2% and root mean squared error by 25.2%, while achieving an R² of 0.44. Total review count showed the greatest predictive importance. Multiplayer support and free-to-play status contributed little despite their performance in the exploratory analysis. Game age also showed high feature importance despite its low correlation with popularity. Overall, the findings suggest that existing indicators of player engagement are stronger predictors of popularity than individual game characteristics.
+
+## Key Words
+Steam, Video Game Popularity, Peak Concurrent Users (CCU), Player Engagement, Random Forest Regression, Predictive Modeling, Exploratory Data Analysis.
